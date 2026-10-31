@@ -5,14 +5,18 @@ on:
     branches:
       - master
     paths-ignore:
+      - '**/*.html'
       - '**/*.md'
-      - '**/doc/*'
+      - '**/*.pl'
+      - '**/*.pm'
   pull_request:
     branches:
       - master
     paths-ignore:
+      - '**/*.html'
       - '**/*.md'
-      - '**/doc/*'
+      - '**/*.pl'
+      - '**/*.pm'
   schedule:
     - cron: "22 7 * * 5"
 
